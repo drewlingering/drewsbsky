@@ -18,7 +18,7 @@ point.
 A science-fiction thriller exploring power, consequence and the fragile
 architecture of history.
 
-│         *****            │
+~o0o~
 
 N. F. Given is a British author writing speculative and science-fiction
 fiction exploring technology, society, and the consequences of
