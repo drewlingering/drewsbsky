@@ -26,4 +26,4 @@ interfering with forces beyond human control.
 
 The Temporal Service is among the author's early published works.
 
-https://drewlinger.github.io/DREWSBSKY/thetemporalservice
+https://drewlingering.github.io/DREWSBSKY/thetemporalservice
