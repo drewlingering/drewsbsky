@@ -1,8 +1,8 @@
 # Acknowledgements
 
-Wattpad
-Microsoft Copilot
-The nephew and niece the author has today
+- Wattpad
+- Microsoft Copilot
+- The nephew and niece I have
 
 ---
 
